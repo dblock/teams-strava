@@ -5,6 +5,7 @@ describe TeamsStrava::Commands::Disconnect do
     include_context 'teams command' do
       let(:args) { ['disconnect'] }
     end
+
     context 'disconnect' do
       # Beta: free for everyone, subscription enforcement disabled.
       it 'works without a subscription' do

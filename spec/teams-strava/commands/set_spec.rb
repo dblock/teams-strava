@@ -4,6 +4,7 @@ describe TeamsStrava::Commands::Set do
   include_context 'teams command' do
     let(:args) { ['set'] }
   end
+
   context 'settings' do
     # Beta: free for everyone, subscription enforcement disabled.
     it 'works without a subscription' do

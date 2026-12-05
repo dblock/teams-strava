@@ -4,6 +4,7 @@ describe TeamsStrava::Commands::Subscription do
   include_context 'teams command' do
     let(:args) { ['subscription'] }
   end
+
   shared_examples_for 'subscription' do
     context 'on trial' do
       before do
@@ -25,6 +26,7 @@ describe TeamsStrava::Commands::Subscription do
 
     context 'with a plan' do
       include_context 'stripe mock'
+
       before do
         stripe_helper.create_plan(id: 'teams-playplay-yearly', amount: 2499, nickname: 'Plan', product: product.id)
       end
@@ -96,6 +98,7 @@ describe TeamsStrava::Commands::Subscription do
     let!(:team) { Fabricate(:team, subscribed: true, installer_id: 'U007') }
 
     it_behaves_like 'subscription'
+
     context 'with another team' do
       let!(:team2) { Fabricate(:team) }
 

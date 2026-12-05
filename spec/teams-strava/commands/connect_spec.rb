@@ -4,6 +4,7 @@ describe TeamsStrava::Commands::Connect do
   include_context 'teams command' do
     let(:args) { ['connect'] }
   end
+
   context 'connect' do
     let(:url) { "https://www.strava.com/oauth/authorize?client_id=client-id&redirect_uri=https://strata.playplay.io/connect&response_type=code&scope=activity:read_all&state=#{user.id}" }
 

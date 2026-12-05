@@ -4,6 +4,7 @@ describe TeamsStrava::Commands::Info do
   include_context 'teams command' do
     let(:args) { ['info'] }
   end
+
   context 'subscribed team' do
     let(:team) { Fabricate(:team, subscribed: true) }
 

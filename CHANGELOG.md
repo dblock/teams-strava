@@ -1,5 +1,6 @@
 ### Changelog
 
+* 2026/12/09: Update strava-ruby-client to 3.3.0, which retries Strava requests that fail with 502, 503, 504, 597 or a connection error ([#36](https://github.com/dblock/teams-strava/pull/36)) - [@dblock](https://github.com/dblock).
 * 2026/11/25: Remove Renovate; dependencies are updated in periodic dependency sweeps ([#33](https://github.com/dblock/teams-strava/pull/33)) - [@dblock](https://github.com/dblock).
 * 2026/11/23: Fix `stats` failing in Teams with "Unknown activity type" by rendering command replies with embeds into a card ([#31](https://github.com/dblock/teams-strava/pull/31)) - [@dblock](https://github.com/dblock).
 * 2026/11/23: Show the official Connect with Strava button in the Store's connect screenshot ([#30](https://github.com/dblock/teams-strava/pull/30)) - [@dblock](https://github.com/dblock).
